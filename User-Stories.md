@@ -1,5 +1,3 @@
-Welcome to the QA-RPG wiki! 
-Currently W.I.P
 
 ## Answering Questions
 As a player, I want to be able to answer questions. When I answer questions wrong, I lose health and when I answer the question right, I earn in-game currency.
