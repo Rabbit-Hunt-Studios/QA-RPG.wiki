@@ -3,7 +3,8 @@
 As a player, I want to be able to answer questions, so that I can learn more by going through different questions and earn some rewards and penalties along the way.
 
 ### Acceptance Criteria 
-- [ ] Given that I can choose an answer from a list of options, when I answer, then I will have rewards or health deductions.
+- [ ] Given that I can choose an answer from a list of options, when I answer correctly, then I will get rewards.
+- [ ] Given that I can choose an answer from a list of options, when I answer wrong, then my character’s health get deducted.
 
 ***
 
