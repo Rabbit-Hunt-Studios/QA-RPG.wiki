@@ -9,12 +9,17 @@ As a player, I want to be able to answer questions. When I answer questions wron
 * Player’s health is deducted when the selected answer is wrong.
 * Player is given in-game currency when the selected answer is right.
 
+***
+
+
 ## Take actions in between Questions
 As a player, I want to be able to select an action while in a dungeon and get a randomized event based on my selection.
 
 ### Acceptance Criteria 
 - If a player chooses the walk option in the dungeon then they get a randomized question.
 - If a player chooses the escape option then the player can either exit immediately or encounter a question first.
+
+***
 
 ## Create Questions
 As a player, I want that the player can create the question that another player can find in the dungeon. If that question can beat other players the owner of that question will gain in-game currency.
@@ -23,12 +28,16 @@ As a player, I want that the player can create the question that another player 
 - Players can create questions that other players can find and answer.
 - If a player answers the created question wrong, the owner of that question will gain in-game currency.
 
+***
+
 ## Report inappropriate questions
 As a player, I want to be able to report inappropriate or unanswered questions. So that the reported question will be disabled if it gets reported enough.
 
 ### Acceptance Criteria
 - Players can report the question if they think the question fits inappropriate criteria.
 - Question owner can see how many times has your question been reported.
+
+***
 
 ## Commended Questions
 
