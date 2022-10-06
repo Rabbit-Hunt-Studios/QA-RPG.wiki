@@ -13,7 +13,7 @@ As a player, I want to be able to select an action while in a dungeon, so that I
 
 ### Acceptance Criteria 
 - [ ] Given that I am in the dungeon, when I choose the walk option, then I will get a randomized question.
-- [ ] Given that I am in the dungeon, when I choose the escape option, then I can either exit immediately or encounter a question first
+- [ ] Given that I am in the dungeon, when I choose the escape option, then I can either exit immediately or encounter a question first.
 
 
 ***
