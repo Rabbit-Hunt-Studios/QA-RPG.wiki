@@ -4,7 +4,7 @@ The application will be implemented into 4 iterations. Each iteration has a dura
 |Iteration| Feature |
 |--|--|
 |1| Implement the base game which has randomized questions for the user to answer.|
-| | Implement the home page that show in-game currency and current lives of the user. |
+| | Implement the home page. |
 | | Players can enter and exit dungeons.|
 | | Players can submit an answer or escape from a battle. |
 | | Players can earn in-game currency when they answer questions correctly.|
