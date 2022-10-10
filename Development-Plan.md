@@ -5,8 +5,9 @@ The application will be implemented into 4 iterations. Each iteration has a dura
 |--|--|
 |1| Implement the base game which has randomized questions for the user to answer.|
 | | Players can enter and exit dungeons.|
-| | Each user has fixed lives and get deducted every time the user answers a question wrong. |
-|2|Users can now register new player accounts using OAuth, login, and log out as players.|
+| | Players can earn in-game currency when they answer questions correctly.|
+| | Each player has fixed lives and get deducted every time the user answers a question wrong. |
+|2| Users can now register new player accounts using OAuth, login, and log out as players.|
 | | Players can create their own questions for other players to answer. |
 | | Implement a question report and commendation system.|
 |3| Set a templates of the question to be fixed that players have to follow.|
