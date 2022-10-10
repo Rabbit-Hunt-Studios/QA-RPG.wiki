@@ -18,7 +18,7 @@
 ## Software Process
 * Iterative and Incremental Development with 2 week iterations
 * Iteration plan with goal, milestones, and tasks updated before start of each iteration
-* Project board and Issue Tracker are kept up-to-date and show actual status
+* Trello board and Issue Tracker are kept up-to-date and show actual status
 * Github Flow to manage development using branches
 * Unit testing and code review of all code
 * Retrospective at the end of each week. A summary of findings is added to each Iteration Plan.
