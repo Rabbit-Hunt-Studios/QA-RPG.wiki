@@ -7,7 +7,9 @@
 |4|(Optional features) Implement separate shops for players to buy items and upgrades for the player’s character. Items can also be found in dungeons.|
 
 ### Milestone
+
 |Iteration| Milestone |
+|--|--|
 |1.|Demo - A user can enter a “dungeon” (placeholder term for question answering area) and choose to continue answering questions or get out of the dungeon.|
 |2.|Logged in Players can create new questions through the forms page.|
 |3.|Players can now only make questions through pre-made templates.|
