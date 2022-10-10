@@ -6,7 +6,7 @@
 |3|Questions now have fixed templates that players have to follow. New templates can be bought with money earned through dungeons. Upload application to cloud.|
 |4|(Optional features) Implement separate shops for players to buy items and upgrades for the player’s character. Items can also be found in dungeons.|
 
-### Milestone
+## Milestone
 
 |Iteration| Milestone |
 |--|--|
@@ -15,7 +15,15 @@
 |3.|Players can now only make questions through pre-made templates.|
 |4.|Players can use in-game currency to buy items and upgrades.|
 
-### Technology and Tools
+## Software Process
+* Iterative and Incremental Development with 1 week iterations
+* Iteration plan with goal, milestones, and tasks updated before start of each iteration
+* Project board and Issue Tracker are kept up-to-date and show actual status
+* Github Flow to manage development using branches
+* Unit testing and code review of all code
+* Retrospective at the end of each week. A summary of findings is added to each Iteration Plan.
+
+## Technology and Tools
 
 * Python - programming language for server-side web application.
 * Django web framework used for the application.
