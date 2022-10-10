@@ -14,3 +14,13 @@
 |2.|Logged in Players can create new questions through the forms page.|
 |3.|Players can now only make questions through pre-made templates.|
 |4.|Players can use in-game currency to buy items and upgrades.|
+
+### Technology and Tools
+
+* Python - programming language for server-side web application.
+* Django web framework used for the application.
+* Python extensions as needed, such as python-decouple to externalize configuration.
+* Github as source code repository, issue tracking, and automatic testing.
+* Github Wiki for project documents.
+* Github Project for backlog, tasks, and work management.
+* PyCharm IDE for coding.
