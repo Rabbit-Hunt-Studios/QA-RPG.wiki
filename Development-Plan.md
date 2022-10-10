@@ -1,6 +1,5 @@
 |Iteration| Feature |
 |--|--|
-|1| Design models and UML diagrams|
 |2| Implement the base game|
 ||Randomized questions|
 ||Each user has fixed lives|
