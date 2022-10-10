@@ -16,7 +16,7 @@
 |4.|Players can use in-game currency to buy items and upgrades.|
 
 ## Software Process
-* Iterative and Incremental Development with 1 week iterations
+* Iterative and Incremental Development with 2 week iterations
 * Iteration plan with goal, milestones, and tasks updated before start of each iteration
 * Project board and Issue Tracker are kept up-to-date and show actual status
 * Github Flow to manage development using branches
