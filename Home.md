@@ -3,3 +3,4 @@ Welcome to the QA-RPG wiki!
 * [[Vision Statement]]
 * [[Requirements]]
 * [[Development Plan]]
+* [[UML Model Design]]
