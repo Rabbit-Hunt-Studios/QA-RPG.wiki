@@ -30,5 +30,5 @@
 * Python extensions as needed, such as python-decouple to externalize configuration.
 * Github as source code repository, issue tracking, and automatic testing.
 * Github Wiki for project documents.
-* Github Project for backlog, tasks, and work management.
+* Trello for backlog, tasks, and work management.
 * PyCharm IDE for coding.
