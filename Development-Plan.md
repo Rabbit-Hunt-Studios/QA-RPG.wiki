@@ -18,6 +18,7 @@ The application will be implemented into 4 iterations. Each iteration has a dura
 | | Upload the application to cloud. |
 |4 (Optional features)| Implement separate shops for players to buy items and upgrades for the player’s character.|
 | | Items can be found in dungeons. |
+| | Different zones of questions separated by their difficulty and how much in-game currency is gained per question.|
 
 ## Milestone
 
