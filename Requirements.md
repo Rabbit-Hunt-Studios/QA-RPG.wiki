@@ -1,5 +1,5 @@
 # Main features
-* User login and logout (use OAuth) to play the game.
+* Players can login and logout (use OAuth) to play the game.
 * Players can enter and exit dungeons (this is the place where the players will be answering questions).
     * Players will encounter random events while in the dungeon and upon exiting.
 * Players can answering questions.
@@ -12,7 +12,7 @@
 * Players can report noneducational questions.
 * Player-made questions can be commended by other players if they think the question is good and commended questions earn more money.
 
-# Optional features
+## Optional features
 * Shop or a place where players can buy items and upgrade.
     * Players can get items from buying in shops.
     * Players can upgrade their health, damage their question inflicts, etc.
