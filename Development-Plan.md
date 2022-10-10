@@ -5,3 +5,10 @@
 |2|Users can now register new player accounts using OAuth, login, and log out as players. Players can create their own questions for other players to answer. Question reporting and commendation systems are also implemented.|
 |3|Questions now have fixed templates that players have to follow. New templates can be bought with money earned through dungeons. Upload application to cloud.|
 |4|(Optional features) Implement separate shops for players to buy items and upgrades for the player’s character. Items can also be found in dungeons.|
+
+### Milestone
+|Iteration| Milestone |
+|1.|Demo - A user can enter a “dungeon” (placeholder term for question answering area) and choose to continue answering questions or get out of the dungeon.|
+|2.|Logged in Players can create new questions through the forms page.|
+|3.|Players can now only make questions through pre-made templates.|
+|4.|Players can use in-game currency to buy items and upgrades.|
