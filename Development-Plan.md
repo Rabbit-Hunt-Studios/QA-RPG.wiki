@@ -5,6 +5,7 @@ The application will be implemented into 4 iterations. Each iteration has a dura
 |--|--|
 |1| Implement the base game which has randomized questions for the user to answer.|
 | | Players can enter and exit dungeons.|
+| | Players can submit an answer or escape from a battle.
 | | Players can earn in-game currency when they answer questions correctly.|
 | | Each player has fixed lives and get deducted every time the user answers a question wrong. |
 |2| Users can now register new player accounts using OAuth, login, and log out as players.|
