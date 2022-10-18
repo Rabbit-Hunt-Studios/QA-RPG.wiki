@@ -31,7 +31,7 @@ Implement the base game which has randomized questions for the user to answer. T
     - Player can choose between escape or continue to move forward in the dungeon.
         - If player chooses to escape, the player will either encounter an question or exit the dungeon.
         - If player chooses to walk forward, the player will find nothing or faced a randomized question.
-    - Update the text based on event on pages. 
+    - Update the text based on event to pages. 
 5. Implement the battle page.
     - Add an options for questions.
     - Add a submit button for players to submit their answer.
