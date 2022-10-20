@@ -6,7 +6,7 @@ Implement the base game which has randomized questions for the user to answer. T
 
 ## Features
 
-- Display the details of the home, dungeon and battle pages.
+- Display the details of the menu, dungeon and battle pages.
 - Users face a randomized event after users take an action in the dungeon.
 - Users choose the choices and fight a monster.
 - Each user lose a lives whether they answer a question not correctly.
@@ -15,7 +15,7 @@ Implement the base game which has randomized questions for the user to answer. T
 
 ## Milestone
 
-- The game display the home page and button thats allows a user to take an action.
+- The game display the dungeon page and button that allows a user to take an action.
 - The game display the battle system and dungeon action system.
  
 ----
