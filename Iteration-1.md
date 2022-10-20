@@ -21,7 +21,7 @@ Implement the base game which has randomized questions for the user to answer. T
 ----
 
 ## Tasks
-
+[Task Board for Iteration 1](https://trello.com/b/dBJc9lKF/iteration1)
 1. Create a QA-RPG Application with question and choice model classes. 
 2. Find a website to pull questions from and put into the game. 
 3. Implement the view for the home page. 
