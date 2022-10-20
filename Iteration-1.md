@@ -36,7 +36,7 @@ Implement the base game which has randomized questions for the user to answer. T
     - Add an options for questions.
     - Add a submit button for players to submit their answer.
     - Add a flee(run away) button to escape the battle.
-    - If the player answers question incorrectly, their health is deducted
+    - If the player answers question incorrectly, the player health is deducted
 6. Implement the admin page. 
 7. Write Unit Tests 
 8. Add CSS Styling. 
