@@ -13,12 +13,14 @@ The application will be implemented into 4 iterations. Each iteration has a dura
 | | Players can create their own questions for other players to answer. |
 | | Player-made questions will earn in-game currency when other players can’t answer said question. |
 | | Implement a question report and commendation system.|
+| | Upload question from Open Trivia DB to application database.|
 |3| Set a templates of the question to be fixed that players have to follow.|
 | | New templates can be bought with in-game currency earn through dungeons.|
 | | Upload the application to cloud. |
-|4 (Optional features)| Implement separate shops for players to buy items and upgrades for the player’s character.|
+|4| Implement separate shops for players to buy items and upgrades for the player’s character.|
 | | Items can be found in dungeons. |
-| | Different zones of questions separated by their difficulty and how much in-game currency is gained per question.|
+| | Players can use item in dungeon or during battle.|
+|5 (optional) | Different zones of questions separated by their category and how much in-game currency is gained per question.|
 
 ## Milestone
 
@@ -28,9 +30,10 @@ The application will be implemented into 4 iterations. Each iteration has a dura
 |2.|Logged in Players can create new questions through the forms page.|
 |3.|Players can now only make questions through pre-made templates.|
 |4.|Players can use in-game currency to buy items and upgrades.|
+|5.|Players can enter different zone.| 
 
 ## Software Process
-* Iterative and Incremental Development with 2 week iterations
+* Iterative and Incremental Development with 1 week iterations
 * Iteration plan with goal, milestones, and tasks updated before start of each iteration
 * Trello board and Issue Tracker are kept up-to-date and show actual status
 * Github Flow to manage development using branches
