@@ -4,6 +4,7 @@
 * [[Requirements]]
 * [[Development Plan]]
 * [[UML Model Design]]
+* [More Information](https://trello.com/b/87UXzdzR/information)
 
 ------------
 ## Iteration plan
