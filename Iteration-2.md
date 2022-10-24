@@ -1,7 +1,57 @@
 ## Goal
 
-- User can logged in as a player, logged in players can create new question and earn an in-game currency from their owned question.
+- User can logged in as a player, logged-in users can create new question and earn an in-game currency from their owned question.
 
 ----
 
 ## Features
+
+- User login and create their account using O-Authentication method.
+- User earn an in-game currency from their owned question.
+
+----
+
+## Milestone
+
+- The game display a create question system and stats system.
+- The game display the report and commend question system.
+ 
+----
+
+## Tasks
+[Task Board for Iteration 2](https://trello.com/b/i1x2v5Mj/iteration2)
+
+1. Create an authentication system using OAuth.
+2. Adjust a admin page to see player list.
+3. Implement the question-create system.
+    - Implement a link on index page to create question page.
+    - Implement an input system with question and choices.
+    - Display the other players questions in index page.
+    - If a player answer the other player question incorrect, the owner will get an in-game currency.
+4. Implement the player profile system.
+    - Display the player stats.
+    - Display the questions that the player owned.
+5. Implement the game data.
+    - Create a dummy account that act as a player.
+    - Dump a data to the dummy player.
+6. Write more unit tests.
+7. Adjust CSS Styling.
+
+----
+
+## Acceptance Criteria
+
+- All of the implemented systems are completely implemented and worked properly.
+- Everything on `iteration 2` branch should be completed and implemented.
+
+
+
+----
+
+## Retrospective
+
+### What went right?
+
+### What went wrong?
+
+### What did we learn?
