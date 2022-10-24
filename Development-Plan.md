@@ -12,9 +12,9 @@ The application will be implemented into 4 iterations. Each iteration has a dura
 |2| Users can now register new player accounts using OAuth, login, and log out as players.|
 | | Players can create their own questions for other players to answer. |
 | | Player-made questions will earn in-game currency when other players can’t answer said question. |
-| | Implement a question report and commendation system.|
+|3| Implement a question report and commendation system.|
 | | Upload question from Open Trivia DB to application database.|
-|3| Set a templates of the question to be fixed that players have to follow.|
+| | Set a templates of the question to be fixed that players have to follow.|
 | | New templates can be bought with in-game currency earn through dungeons.|
 | | Upload the application to cloud. |
 |4| Implement separate shops for players to buy items and upgrades for the player’s character.|
