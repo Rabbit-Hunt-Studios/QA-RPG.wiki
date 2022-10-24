@@ -17,10 +17,10 @@ The application will be implemented into 4 iterations. Each iteration has a dura
 | | Upload question from Open Trivia DB to application database.|
 | | Set a templates of the question to be fixed that players have to follow.|
 | | New templates can be bought with in-game currency earn through dungeons.|
-| | Upload the application to cloud. |
 |4| Implement separate shops for players to buy items and upgrades for the player’s character.|
 | | Items can be found in dungeons. |
 | | Players can use item in dungeon or during battle.|
+| | Upload the application to cloud. |
 |5 (optional) | Different zones of questions separated by their category and how much in-game currency is gained per question.|
 
 ## Milestone
