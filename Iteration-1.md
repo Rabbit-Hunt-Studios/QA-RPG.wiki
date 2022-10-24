@@ -48,3 +48,18 @@ Implement the base game which has randomized questions for the user to answer. T
 - The base applications are running without any risk.
 - All of the features are implemented and worked smoothly.
 - Everything on ``iteration1``  should be completed and be implemented.
+
+----
+
+## Retrospective
+
+### What went right?
+- Despite the setback that we mentioned in what went wrong, we got to work quick and solved the problem with a new plan.
+
+### What went wrong?
+- Our decision in dividing up the work for this iteration was quite poor. Due to this, work was delayed and we had to plan everything again wasting even more time.
+
+### What did we learn?
+- The main takeaway is to use a better method of dividing the work in a iteration. We also learned how to use tailwind CSS framework for future iterations. 
+
+
