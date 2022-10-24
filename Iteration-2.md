@@ -30,7 +30,7 @@
     - If a player answer the other player question incorrect, the owner will get an in-game currency.
 4. Implement the player profile system.
     - Display the player stats.
-    - Display the questions that the player owned.
+    - Display the questions that the player was owned.
 5. Implement the game data.
     - Create a dummy account that act as a player.
     - Dump a data to the dummy player.
