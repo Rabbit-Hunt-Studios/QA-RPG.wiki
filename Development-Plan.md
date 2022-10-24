@@ -1,4 +1,4 @@
-The application will be implemented into 4 iterations. Each iteration has a duration of 2 weeks. For total of 8 weeks.
+The application will be implemented into 5 iterations. Each iteration has a duration of 1-2 weeks. For total of 7 weeks.
 
 ### Timeline
 |Iteration| Feature |
