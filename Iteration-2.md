@@ -7,6 +7,7 @@
 ## Features
 
 - User login and create their account using O-Authentication method.
+- User can create new questions.
 - User earn an in-game currency from their owned question.
 
 ----
@@ -14,8 +15,6 @@
 ## Milestone
 
 - The game display a create question system and stats system.
-- The game display the report and commend question system.
- 
 ----
 
 ## Tasks
