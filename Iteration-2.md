@@ -15,6 +15,8 @@
 ## Milestone
 
 - The game display a create question system and stats system.
+- Logged in Players can create new questions through the forms page.
+
 ----
 
 ## Tasks
