@@ -52,7 +52,10 @@
 ## Retrospective
 
 ### What went right?
-
+- Completing backend work on time.
+- We plan well and divide the work better than iteration 1.
 ### What went wrong?
-
+- The frontend job exceeded the specified time.
+- We have to rework from the old one that doesn't work.
 ### What did we learn?
+- We learn more about Google OAuth.
