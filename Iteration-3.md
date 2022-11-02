@@ -6,7 +6,7 @@
 
 ## Features
 
-- Question templates are available in the shop page that user can enter and buy.
+- Question templates are available in the shop page that user can enter and buy it.
 - User can only used question templates to create the question.
 - A 1-by-1 report or commend system.
 
