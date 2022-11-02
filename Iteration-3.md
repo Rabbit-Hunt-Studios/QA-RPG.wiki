@@ -1,6 +1,6 @@
 ## Goal
 
-- Create the shop page, question templates that can be bought from the shop, import questions into the API server, and implement the report-commend system.
+- Create a shop page where users can purchase question templates, import question into the application, and update the report and commend system.
 
 ----
 
