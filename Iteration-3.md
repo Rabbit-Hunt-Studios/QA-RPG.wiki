@@ -1,36 +1,48 @@
 ## Goal
 
-- Create the store page, question templates that can be bought from the shop, import questions into the API server, and implement the report-commend system.
+- Create the shop page, question templates that can be bought from the shop, import questions into the API server, and implement the report-commend system.
 
 ----
 
 ## Features
 
 - Question templates are available in the shop page that user can enter and buy.
-- If questions have the exceeded amount of report, the question will be automatically disabled.
-- If questions have the exceeded amount of commend, the owner of the question will get a bonus in-game currency.
-- Each player can report or commend only 1 time for each question.
-
+- User can only used question templates to create the question.
+- A 1-by-1 report or commend system.
 
 ----
 
 ## Milestone
 
+- User can purchase question templates that is available in the shop page.
+- Each player can report or commend only 1 time for each question.
 
 ----
 
 ## Tasks
 [Task Board for Iteration 3](https://trello.com/b/Fg7VSDhv/iteration3)
 
-
-6. Write more unit tests.
-7. Adjust CSS Styling.
+1. Implement the shop page.
+    - The shop's category should be divided (items, upgrade, templates).
+    - Question templates are shown in the shop page.
+    - Player can bought question templates from the shop.
+2. Add the question templates.
+    - User can only create question through the template.
+    - Templates is saved correctly.
+3. Add a question into the application using the API Server.
+4. Implement the report and commend system.
+    - Players can either report or commend questions for each question. 
+    - If the question have certain amount of reports. The question will be disabled.
+    - If the question have certain amount of commends. The owner of the questions will get rewarded in-game currency.
+5. Write more unit tests.
+6. Adjust CSS Styling.
 
 ----
 
 ## Acceptance Criteria
 
 - All of the implemented systems are completely implemented and worked properly.
+- The API server can run without any problems and syntac error.
 - Everything on `iteration 3` branch should be completed and implemented.
 
 
