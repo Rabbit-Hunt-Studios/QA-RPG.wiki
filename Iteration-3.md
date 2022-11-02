@@ -6,11 +6,16 @@
 
 ## Features
 
+- Question templates are available in the shop page that user can enter and buy.
+- If questions have the exceeded amount of report, the question will be automatically disabled.
+- If questions have the exceeded amount of commend, the owner of the question will get a bonus in-game currency.
+- Each player can report or commend only 1 time for each question.
 
 
 ----
 
 ## Milestone
+
 
 ----
 
