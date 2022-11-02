@@ -35,7 +35,7 @@
     - If the question have certain amount of reports. The question will be disabled.
     - If the question have certain amount of commends. The owner of the questions will get rewarded in-game currency.
 5. Write more unit tests.
-6. Adjust CSS Styling.
+6. Add CSS Styling.
 
 ----
 
