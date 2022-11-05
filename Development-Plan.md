@@ -21,7 +21,8 @@ The application will be implemented into 5 iterations. Each iteration has a dura
 | | Items can be found in dungeons. |
 | | Players can use item in dungeon or during battle.|
 | | Upload the application to cloud. |
-|5 (optional) | Different zones of questions separated by their category and how much in-game currency is gained per question.|
+|5 | | 
+|6 (optional) | Different zones of questions separated by their category and how much in-game currency is gained per question.|
 
 ## Milestone
 
