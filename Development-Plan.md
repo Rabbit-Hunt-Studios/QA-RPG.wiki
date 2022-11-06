@@ -20,8 +20,8 @@ The application will be implemented into 5 iterations. Each iteration has a dura
 |4| Implement separate shops for players to buy items and upgrades for the player’s character.|
 | | Items can be found in dungeons. |
 | | Players can use item in dungeon or during battle.|
+|5| Players can find boss questions. | 
 | | Upload the application to cloud. |
-|5 | | 
 |6 (optional) | Different zones of questions separated by their category and how much in-game currency is gained per question.|
 
 ## Milestone
