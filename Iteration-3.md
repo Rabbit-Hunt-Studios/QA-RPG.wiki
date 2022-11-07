@@ -52,10 +52,10 @@
 ## Retrospective
 
 ### What went right?
-
+- 
 
 ### What went wrong?
-
+- We move some unittest work to the next iteration due to that we don't want to overtime it.
 
 ### What did we learn?
 
