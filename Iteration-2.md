@@ -55,7 +55,7 @@
 - Completing backend work on time.
 - We plan well and divide the work better than iteration 1.
 ### What went wrong?
-- The frontend job exceeded the specified time.
-- We have to rework from the old one that doesn't work.
+- The frontend tasks exceeded the specified time.
+- We had to rewrite code for login and signup due to unforeseen circumstances.
 ### What did we learn?
-- We learn more about Google OAuth.
+- We learned more about Google OAuth.
