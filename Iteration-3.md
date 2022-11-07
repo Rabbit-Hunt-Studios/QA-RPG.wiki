@@ -42,7 +42,7 @@
 ## Acceptance Criteria
 
 - All of the implemented systems are completely implemented and worked properly.
-- The API server can run without any problems and syntax error.
+- Base game contains questions in database and is ready to be used.
 - Everything on `iteration 3` branch should be completed and implemented.
 
 
