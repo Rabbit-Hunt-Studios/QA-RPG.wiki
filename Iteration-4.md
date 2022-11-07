@@ -14,8 +14,9 @@
 
 ## Milestone
 
-- User can bought items and upgrades in the shop page.
+- User can bought items in the shop page.
 - User can get items through the shop or from the treasure.
+- User can upgrades at profile page.
 
 ----
 
