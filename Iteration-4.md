@@ -47,8 +47,10 @@
 
 ## Acceptance Criteria
 
-- All of the implemented systems are completely implemented and worked properly.
-- Everything on `iteration 4` branch should be completed and merged.
+- Player can upgrades their ability at their profile page.
+- 
+- 
+
 
 
 
