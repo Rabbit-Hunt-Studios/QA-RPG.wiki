@@ -38,7 +38,7 @@
 ## Acceptance Criteria
 
 - The game allows players to create their own questions.
-- 
+- Game now has signup and login.
 
 ----
 
