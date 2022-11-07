@@ -52,10 +52,10 @@
 ## Retrospective
 
 ### What went right?
-- 
+- We identified a problem in the battle page and solved the problem quite quickly and effectively.
 
 ### What went wrong?
-- We move some unittest work to the next iteration due to that we don't want to overtime it.
+- We had to move unittest task to the next iteration due to exceeding the time frame.
 
 ### What did we learn?
-
+- We have to be more careful when pushing work and checking before approving a merge.
