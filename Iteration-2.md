@@ -43,7 +43,7 @@
 
 - Report and commend systems are completely implemented and worked properly.
 - Players can now only create questions through templates.
-
+- Player now have inventories that can store templates they currently own.
 
 ----
 
