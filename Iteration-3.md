@@ -25,15 +25,17 @@
 1. Implement the shop page.
     - The shop's category should be divided (items, upgrade, templates).
     - Question templates are shown in the shop page.
-    - Player can bought question templates from the shop.
+    - Player can use in-game currency to buy question templates from the shop.
 2. Add the question templates.
     - User can only create question through the template.
-    - Templates is saved correctly.
+    - Amount of template a player owns is saved correctly.
 3. Add a question into the application using the API Server.
 4. Implement the report and commend system.
     - Players can either report or commend questions for each question. 
     - If the question have certain amount of reports. The question will be disabled.
     - If the question have certain amount of commends. The owner of the questions will get rewarded in-game currency.
+5. Implement the game data.
+    - Create a dummy account that will own the base game's questions.
 5. Write more unit tests.
 6. Add CSS Styling.
 
