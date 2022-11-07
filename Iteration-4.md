@@ -47,9 +47,10 @@
 
 ## Acceptance Criteria
 
-- Player can upgrades their ability at their profile page.
-- 
-- 
+- Player can upgrades their ability.
+- Player can use items.
+- Player has inventories that store items.
+- Everything that implemented should be worked.
 
 
 
