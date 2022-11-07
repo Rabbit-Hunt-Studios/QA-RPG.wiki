@@ -41,10 +41,10 @@
 
 ## Acceptance Criteria
 
-- All of the implemented systems are completely implemented and worked properly.
 - Base game contains questions in database and is ready to be used.
-- Everything on `iteration 3` branch should be completed and implemented.
-
+- Report and commend systems are completely implemented and worked properly.
+- Players can now only create questions through templates.
+- Player now have inventories that can store templates they currently own.
 
 
 ----
