@@ -33,8 +33,7 @@
     - Display the player stats.
     - Display the questions that the player was owned.
 5. Implement the game data.
-    - Create a dummy account that act as a player.
-    - Dump a data to the dummy player.
+    - Create a dummy account that will own the base game's questions.
 6. Write more unit tests.
 7. Adjust CSS Styling.
 
@@ -42,9 +41,8 @@
 
 ## Acceptance Criteria
 
-- All of the implemented systems are completely implemented and worked properly.
-- Everything on `iteration 2` branch should be completed and implemented.
-
+- Report and commend systems are completely implemented and worked properly.
+- Players can now only create questions through templates.
 
 
 ----
