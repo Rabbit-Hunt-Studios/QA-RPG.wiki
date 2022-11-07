@@ -45,9 +45,8 @@ Implement the base game which has randomized questions for the user to answer. T
 
 ## Acceptance Criteria
 
-- The base applications are running without any risk.
-- All of the features are implemented and worked smoothly.
-- Everything on ``iteration1``  should be completed and be implemented.
+- The base applications can be ran.
+- All of the features of base game are implemented.
 
 ----
 
