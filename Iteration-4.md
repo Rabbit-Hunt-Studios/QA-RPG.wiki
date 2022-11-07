@@ -35,17 +35,19 @@
     - Separate the inventory in dungeon page and out of dungeon page.
     - After the player dies, the player loses all of items in the inventory.
     - Player can choose items to help out in the dungeon.
-5. Implement the
-5. Write more unit tests.
-6. Add CSS Styling.
+5. Add the shop page.
+    - Separate the categories between items and templates.
+    - Items list are display on shop page.
+    - Player can buy items from shop.
+6. Write more unit tests.
+7. Add CSS Styling.
 
 ----
 
 ## Acceptance Criteria
 
 - All of the implemented systems are completely implemented and worked properly.
-- The API server can run without any problems and syntax error.
-- Everything on `iteration 3` branch should be completed and implemented.
+- Everything on `iteration 4` branch should be completed and merged.
 
 
 
