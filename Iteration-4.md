@@ -1,39 +1,41 @@
 ## Goal
 
-- Implement an upgrade and items system that help the player in-game.
-- Create the items and upgrades list in the shop page that player can buy.
+- Implement an upgrade and items system that help the player in-game, create the items and upgrades list in the shop page that player can buy, and adding the inventory system.
+
 
 ----
 
 ## Features
 
 - Player can upgrade to increase their ability ex. max hp, max currency etc.
-- Player can use their items to help out in the dungeon or battle.
+- Player can use their items to help throughout in the dungeon or battle.
 
 ----
 
 ## Milestone
 
-- User can purchase question templates that is available in the shop page.
-- Each player can report or commend only 1 time for each question.
+- User can bought items and upgrades in the shop page.
+- User can get items through the shop or from the treasure.
 
 ----
 
 ## Tasks
-[Task Board for Iteration 3](https://trello.com/b/Fg7VSDhv/iteration3)
+[Task Board for Iteration 4](https://trello.com/b/FcdxJBOH/iteration4)
 
-1. Implement the shop page.
-    - The shop's category should be divided (items, upgrade, templates).
-    - Question templates are shown in the shop page.
-    - Player can bought question templates from the shop.
-2. Add the question templates.
-    - User can only create question through the template.
-    - Templates is saved correctly.
-3. Add a question into the application using the API Server.
-4. Implement the report and commend system.
-    - Players can either report or commend questions for each question. 
-    - If the question have certain amount of reports. The question will be disabled.
-    - If the question have certain amount of commends. The owner of the questions will get rewarded in-game currency.
+1. Implement the item system.
+    - Player can buy items from the shop.
+    - Player can get items from the treasure in the dungeon.
+    - Player can use items to help out through the dungeon or battle.
+2. Adding the select items page.
+3. Implement the upgrade system.
+    - Player can upgrade their max hp, max currency, rate that earn of the currency from question , rate that earn of the currency from defeated 
+      monster(Optional).
+    - Player can upgrade at their profile page.
+4. Implement the inventory system.
+    - Separate the inventory in dungeon page and out of dungeon page.
+    - After the player dies, the player loses all of items in the inventory.
+    - Player can choose items to help out in the dungeon.
+5. Implement the
 5. Write more unit tests.
 6. Add CSS Styling.
 
