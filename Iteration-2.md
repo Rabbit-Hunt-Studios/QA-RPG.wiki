@@ -26,21 +26,19 @@
 2. Adjust a admin page to see player list.
 3. Implement the question-create system.
     - Implement a link on index page to create question page.
-    - Implement an input system with question and choices.
-    - Display the other players questions in index page.
-    - If a player answer the other player question incorrect, the owner will get an in-game currency.
+    - Implement an a question creation page that allows players to input their own question and choices.
 4. Implement the player profile system.
     - Display the player stats.
     - Display the questions that the player was owned.
-5. Implement the game data.
-    - Create a dummy account that will own the base game's questions.
-6. Write more unit tests.
-7. Adjust CSS Styling.
+5. Write unittests for new features.
+6. Adjust CSS Styling.
 
 ----
 
 ## Acceptance Criteria
 
+- The game allows players to create their own questions.
+- 
 
 ----
 
