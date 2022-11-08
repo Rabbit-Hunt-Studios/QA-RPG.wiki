@@ -16,3 +16,4 @@
 ------------
 ## Code Review
 * [Procedure & Checklist](https://docs.google.com/document/d/13_Uhq8N7CQvEMuKJAu4okyBVEX6qFvGosdCFnI4qr9U/edit?usp=sharing)
+* [Summary](https://docs.google.com/document/d/1ACiJiLkNy8LoGfSJ7q6d6SEKN6bqgHyYvPkojtsd70k/edit?usp=sharing)
