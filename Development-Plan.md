@@ -33,7 +33,8 @@ The application will be implemented into 5 iterations. Each iteration has a dura
 |2.|Logged in Players can create new questions through the forms page.|
 |3.|Players can now only make questions through pre-made templates.|
 |4.|Players can use in-game currency to buy items and upgrades.|
-|5.|Players can enter different zone.| 
+|5.|Players can find boss questions.|
+|6.|Players can enter different zone.| 
 
 ## Software Process
 * Iterative and Incremental Development with 1 week iterations
