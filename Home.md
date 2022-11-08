@@ -12,3 +12,7 @@
 * [[Iteration 2]]
 * [[Iteration 3]]
 * [[Iteration 4]]
+
+------------
+## Code Review
+* [Procedure & Checklist](https://docs.google.com/document/d/13_Uhq8N7CQvEMuKJAu4okyBVEX6qFvGosdCFnI4qr9U/edit?usp=sharing)
