@@ -17,7 +17,8 @@ The application will be implemented into 5 iterations. Each iteration has a dura
 | | Upload question from Open Trivia DB to application database.|
 | | Set a templates of the question to be fixed that players have to follow.|
 | | New templates can be bought with in-game currency earn through dungeons.|
-|4| Implement separate shops for players to buy items and upgrades for the player’s character.|
+|4| Implement separate shops for players to buy items.|
+| | Player can upgrades player’s character and  player’s questions.|
 | | Items can be found in dungeons. |
 | | Players can use item in dungeon or during battle.|
 |5| Players can find boss questions. | 
