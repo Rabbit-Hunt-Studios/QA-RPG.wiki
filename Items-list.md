@@ -13,7 +13,7 @@ Store-bought items have minor benefits and can be bought with coins in the store
 * Mechanical engineering at its finest, shoots straight as a die. Adds 20 percent to your escape chance.
 
 ### Shield
-* Sturdy, reliable, now that's a shield. Blocks 20 percent of damage taken when taking damage.
+* Sturdy, reliable, now that's a shield. Blocks 20 percent of damage taken.
 
 ### Coin bag
 * Hand crafted leather bag that holds more than you think. Adds 50 percent of coin gained.
