@@ -39,7 +39,7 @@ added benefits along with penalties.
 * A once legendary shield worn down to its last use. Blocks 100 percent of damage taken up to 27 damage otherwise take 50 percent extra damage.
 
 
-## Chest Exclusives
+## Chest Exclusive items
 Chest exclusives, similarly to Cursed items, have a chance of being dropped from chests only and have major benefits upon using them.
 
 ### Mega Potion
