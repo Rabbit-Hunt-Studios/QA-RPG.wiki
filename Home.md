@@ -6,6 +6,10 @@
 * [[UML Model Design]]
 * [More Information](https://trello.com/b/87UXzdzR/information)
 
+## About the game
+* [[How to play]]
+* [[Items list]]
+
 ------------
 ## Iteration plan
 * [[Iteration 1]]
