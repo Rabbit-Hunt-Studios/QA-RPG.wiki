@@ -1,10 +1,10 @@
 ## Overview
-These are the items currently in our game. They are divided into 3 categories: store-bought, cursed, and chest exclusives.
+These are the items currently in our game. They are divided into 3 categories: store, cursed, and chest exclusives.
 As each name suggests, each category of items is acquired through different methods. Item effects are applied either instantly or take effect when
 you fight or run away.
 
-## Store-bought items
-Store-bought items have minor benefits and can be bought with coins in the store on the index page.
+## Store items
+Store items have minor benefits and can be bought with coins in the store on the index page.
 
 ### Minor Potion
 * A simple healing concoction made from various herbs and monster parts. Heals 20 health points instantly upon use.
