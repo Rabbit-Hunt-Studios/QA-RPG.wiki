@@ -4,7 +4,7 @@ As each name suggests, each category of items is acquired through different meth
 
 
 ## Store-bought items
-Store-bought items has minor benefits and can be bought with coins in the store on the index page.
+Store-bought items have minor benefits and can be bought with coins in the store on the index page.
 
 ### Minor potion
 * A simple healing concoction made from various herbs and monster parts. Heals 20 health points instantly upon use.
@@ -13,10 +13,10 @@ Store-bought items has minor benefits and can be bought with coins in the store 
 * Mechanical engineering at its finest, shoots straight as a die. Adds 20 percent to your escape chance.
 
 ### Shield
-* Sturdy, reliable, now that's a shield. Blocks 20 percent of damage taken when you answer incorrectly.
+* Sturdy, reliable, now that's a shield. Blocks 20 percent of damage taken when taking damage.
 
 ### Coin bag
-* Hand crafted leather bag holds more than you think. Adds 50 percent of coin gained when you answer correctly.
+* Hand crafted leather bag holds more than you think. Adds 50 percent of coin gained.
 
 
 ## Cursed items
