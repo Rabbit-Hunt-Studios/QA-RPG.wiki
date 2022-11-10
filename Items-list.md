@@ -16,7 +16,7 @@ Store items have minor benefits and can be bought with coins in the store on the
 * A simple healing concoction made from various herbs and monster parts. Heals 20 health points instantly upon use.
 
 ### Crossbow - 75 coins
-* Mechanical engineering at its finest, shoots straight as a die. Adds 20 percent to your escape chance.
+* Mechanical engineering at its finest, shoots straight as a die. Adds 10 percent to your escape chance.
 
 ### Iron Shield - 75 coins
 * Sturdy, reliable, now that's a shield. Blocks 20 percent of damage taken.
@@ -33,13 +33,13 @@ added benefits along with penalties.
 * A mysterious devilish aura surrounds it. Multiplies coin gain by 3 times, but also multiplies damage taken by 2 times.
 
 ### Blood Pact
-* Your blood is valuable to demons as coins are to you. Lose 15 health instantly, but multiplies coin gain by 2 times.
+* Your blood is valuable to demons as coins are to you. Lose 15 percent of max health instantly, but multiplies coin gain by 2 times.
 
 ### Poisonous Cloud
-* Don't know who thought using poison was a good idea. Lose 10 health instantly, but gain 100 percent escape chance.
+* Don't know who thought using poison was a good idea. Lose 10 health instantly, but adds 30 percent escape chance.
 
 ### Adrenaline Shot
-* Blood rushes through your body, empowering you for a short period. Heals 25 percent of max health, but coin gains becomes zero.
+* Blood rushes through your body, empowering you for a short period. Heals 12 percent of max health, but coin gains becomes zero.
 
 ### Broken Shield
 * A once legendary shield worn down to its last use. Blocks 100 percent of damage taken up to 27 damage otherwise take 50 percent extra damage.
