@@ -1,7 +1,7 @@
-## Overview
+# Overview
 These are the items currently in our game. They are divided into 3 categories: store, cursed, and chest exclusives.
-As each name suggests, each category of items is acquired through different methods. Item effects are applied either instantly or take effect when
-you fight or run away. You may only use 1 item per battle.
+As each name suggests, items in each category is acquired through different methods. Item effects are applied either instantly or take effect when
+you fight or run away or both. You may only use 1 item per battle.
 
 ## Store items
 Store items have minor benefits and can be bought with coins in the store on the index page.
