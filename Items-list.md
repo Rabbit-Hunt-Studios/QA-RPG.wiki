@@ -36,7 +36,7 @@ added benefits along with penalties.
 * Your blood is valuable to demons as coins are to you. Lose 15 percent of max health instantly, but multiplies coin gain by 2 times.
 
 ### Poisonous Cloud
-* Don't know who thought using poison was a good idea. Lose 10 health instantly, but adds 30 percent escape chance.
+* Don't know who thought using poison was a good idea. Lose 10 percent of max health instantly, but adds 30 percent escape chance.
 
 ### Adrenaline Shot
 * Blood rushes through your body, empowering you for a short period. Heals 12 percent of max health, but coin gains becomes zero.
