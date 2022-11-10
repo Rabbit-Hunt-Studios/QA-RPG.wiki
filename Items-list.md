@@ -71,3 +71,6 @@ Chest exclusives, similarly to Cursed items, have a chance of being dropped from
 
 ### Book of Alchemy
 * Every imaginable forbidden magic is contained in this very book. Coin gain is multiplied by 2.5.
+
+### Glove of Midas
+* A glove enchanted with replication magic. Ensures that 2 items of the same kind drop from monster.
