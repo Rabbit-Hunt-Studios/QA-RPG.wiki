@@ -7,7 +7,7 @@ you fight or run away or both. You may only use 1 item per battle.
 Store items have minor benefits and can be bought with coins in the store on the index page.
 
 ### Dungeon Candy - 30 coins
-* A sweet candy favored by adventurers. Heals 10 health points instantly upon use.
+* A sweet candy favored by adventurers. Heals 5 to 10 health points instantly upon use.
 
 ### Wooden Shield - 30 coins
 * Flimsy shield that looks like its about to break any time. Blocks 6 damage of incoming damage. 
