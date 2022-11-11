@@ -51,7 +51,7 @@ added benefits along with penalties.
 * An Ancient rune which is triggered with your blood. Lose 5 percent of your max health instantly, and block 27.5 percent of incoming damage.
 
 ### Mermaid Tears
-* Legend has it, these tears were a gift from a mermaid to a pirate. Heal 17.5 percent of max health instantly, but gain 1.75 multiplier to incoming damage.
+* Legend has it, these teras were from a grieving mother. Heal 17.5 percent of max health instantly, but gain 1.75 multiplier to incoming damage.
 
 
 ## Chest Exclusive items
