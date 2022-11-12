@@ -10,7 +10,7 @@ Store items have minor benefits and can be bought with coins in the store on the
 * A sweet candy favored by adventurers. Heals 5 to 10 health points instantly upon use.
 
 ### Wooden Shield - 30 coins
-* Flimsy shield that looks like its about to break any time. Blocks 6 damage of incoming damage. 
+* Flimsy shield that looks like its about to break any time. Blocks 6 damage. 
 
 ### Minor Potion - 75 coins
 * A simple healing concoction made from various herbs and monster parts. Heals 20 health points instantly upon use.
