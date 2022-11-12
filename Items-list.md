@@ -19,21 +19,20 @@ Store items have minor benefits and can be bought with coins in the store on the
 * Mechanical engineering at its finest, shoots straight as a die. Adds 10 percent to your escape chance.
 
 ### Iron Shield - 75 coins
-* Sturdy, reliable, now that's a shield. Blocks 20 percent of damage taken.
+* Sturdy, reliable, now that's a shield. Blocks 37.5 percent of damage taken.
 
 ### Coin bag - 75 coins
-* Hand crafted leather bag that holds more than you think. Adds 50 percent of coin gained.
-
+* Hand crafted leather bag that holds more than you think. Coin gain is multiplied by 1.8.
 
 ## Cursed items
 Cursed items have a chance of being dropped from killing monsters only in the dungeon and items in this category typically have some 
 added benefits along with penalties.
 
 ### Greedy bag
-* A mysterious devilish aura surrounds it. Multiplies coin gain by 3 times, but also multiplies damage taken by 2 times.
+* A mysterious devilish aura surrounds it. Multiplies coin gain by 3 times, but also multiplies damage taken by 2.5 times.
 
 ### Blood Pact
-* Your blood is valuable to demons as coins are to you. Lose 15 percent of max health instantly, but multiplies coin gain by 2 times.
+* Your blood is valuable to demons as coins are to you. Lose 15 percent of max health instantly, but multiplies coin gain by 2.25 times.
 
 ### Poisonous Cloud
 * Don't know who thought using poison was a good idea. Lose 10 percent of max health instantly, but adds 30 percent escape chance.
@@ -67,7 +66,7 @@ Chest exclusives, similarly to Cursed items, have a chance of being dropped from
 * A shield built from materials existing only in legends. Blocks 50 percent of incoming damage.
 
 ### Ambrosia
-* This drink is said to be procured from the Fountain of Youth. Heal 25 percent of max health instantly and blocks 25 percent of incoming damage.
+* This drink is said to be procured from the Fountain of Youth. Heal 30 percent of max health instantly and blocks 30 percent of incoming damage.
 
 ### Book of Alchemy
 * Every imaginable forbidden magic is contained in this very book. Coin gain is multiplied by 2.5.
