@@ -60,10 +60,10 @@
 ## Retrospective
 
 ### What went right?
-
+We finally delivered both front-end and back-end work on time.
 
 ### What went wrong?
-
+Nothing noteworthy.
 
 ### What did we learn?
-
+We learned about authorizing and login with Discord.
