@@ -63,7 +63,7 @@
 We finally delivered both front-end and back-end work on time.
 
 ### What went wrong?
-Nothing noteworthy.
+We need to push work up on Github more, for other members to see the work progress.
 
 ### What did we learn?
 We learned about authorizing and login with Discord.
