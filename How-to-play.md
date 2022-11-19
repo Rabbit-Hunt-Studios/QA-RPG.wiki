@@ -10,22 +10,27 @@
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/63787669d91315004a9b2122/download/home.png)
 
+----
+
 ### Hub page
 * Player can choose variety type of options.
     * Dungeon : Enter the dungeon to answer the question.
-    * Shop : Player can buy items and question templates from here.
-    * Summon : Player can use their question templates to summon a custom question that other player can found.
-    * Profile : Player can look into their created question, inventory and the player can upgrade to increase their power.
+    * Shop : Players can buy items and question templates from here.
+    * Summon : Players can use their question templates to summon a custom question that other player can found.
+    * Profile : Players can look into their created question, inventory and the player can upgrade to increase their power.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/63787900a8ab0e0126bbd75c/download/Main.png)
 
+----
+
 ### Select item page
 * After player pressed dungeon button player will select their items before enter their dungeon. The default is 3 items per round.
-    * Optinal : Player can enter dungeon without choosing an item.
+    * Optinal : Players can enter dungeon without choosing an item.
     * Tips! : You can upgrade the max dungeon inventory by awaken in the upgrade page.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/63787cd88c7fc10227a2ae95/download/select.png)
 
+----
 
 ### Dungeon page
 * A player has 2 options to choose
@@ -34,6 +39,7 @@
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378a73b2c2ccb006e5aaf59/download/dungeon2.png) 
 
+----
 
 ### Battle page
 * When player face a monster, it's mean that player is in the battle in the dungeon.
@@ -41,9 +47,19 @@
     * Tips : you can run away from monster but it's not guarantee that you can escape a battle.
     * Tips#2 : You can use an item by select an item from your dungeon inventory but you can use 1 item per battle.
     * Optional : If you think the question is bad or this question is underrated you can choose to report or commend by ticking on the top-right.
- 
+    * Warning ! : If you died in a battle, all of your coins and items gained from the dungeon are lost.
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378a9b8dab5b1062bc69955/download/battle.png)
 
+----
+### Shop page
+* A player can buy items and question templates.
+    * Warning! : You can buy only 1 items or question template at a time.
+    * Tips : A player can hold their cursor to the item to see its description.
+![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378adc588a5a300a57d5ff2/download/shop.png)
+
+
+
+----
 ### Summon page
 * Before summoning a monster, you have to choose the question templates that you want to summon.
 
