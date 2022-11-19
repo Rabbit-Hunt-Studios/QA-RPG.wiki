@@ -20,7 +20,7 @@
     * Profile : Players can look into their created question, inventory and the player can upgrade to increase their power.
     * How to play : Player can look into the tutorial (This page).
 
-
+![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378f45b3c3768009eab676d/download/Hubhub.png)
 
 ----
 
@@ -37,8 +37,14 @@
 * A player has 2 options to choose
     * Walk : A player walk-in through the dungeon and face a random event.
     * Exit : A player exit from the dungeon but randomly face a monster before exit or not.
+    * Report previous question : If a player want to report previous question. Player can press this button.
+* There is a different type of text color depend on the action
+    * Red : Losing health points.
+    * Green : Healing.
+    * Yellow : Earn a coin.
+    * Blue : Earn an item.
 
-![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378a73b2c2ccb006e5aaf59/download/dungeon2.png) 
+![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378f460b02190063043797a/download/Dungeon3.png)
 
 ----
 
