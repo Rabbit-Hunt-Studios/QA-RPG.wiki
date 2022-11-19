@@ -54,7 +54,8 @@
 * Player have to answer a question by choosing a correct choice and click fight to fight a monster.
     * Tips : you can run away from monster but it's not guarantee that you can escape a battle.
     * Tips#2 : You can use an item by select an item from your dungeon inventory but you can use 1 item per battle.
-    * Optional : If you think the question is bad or this question is underrated you can choose to report or commend by ticking on the top-right.
+    * Optional : If you think the question is bad or this question is underrated you can choose to report or commend by ticking on the top-right corner  
+      before you fight a monster or run away.
     
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378a9b8dab5b1062bc69955/download/battle.png)
 
@@ -62,7 +63,6 @@
 
 ### Shop page
 * A player can buy items and question templates.
-    * Warning! : You can buy only 1 items or question template at a time.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378adc588a5a300a57d5ff2/download/shop.png)
 * Tips : A player can hold their cursor to the item to see its description.
