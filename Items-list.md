@@ -10,7 +10,10 @@ Store items have minor benefits and can be bought with coins in the store on the
 * A sweet candy favored by adventurers. Heals 5 to 10 health points instantly upon use.
 
 ### Wooden Shield - 30 coins
-* Flimsy shield that looks like its about to break any time. Blocks 6 damage. 
+* Flimsy shield that looks like its about to break any time. Blocks 6 damage.
+
+### Coin bag - 30 coins
+* Hand crafted leather bag that holds more than you think. Coin gain is multiplied by 2.1.
 
 ### Minor Potion - 75 coins
 * A simple healing concoction made from various herbs and monster parts. Heals 20 health points instantly upon use.
@@ -21,8 +24,6 @@ Store items have minor benefits and can be bought with coins in the store on the
 ### Iron Shield - 75 coins
 * Sturdy, reliable, now that's a shield. Blocks 37.5 percent of damage taken.
 
-### Coin bag - 75 coins
-* Hand crafted leather bag that holds more than you think. Coin gain is multiplied by 2.1.
 
 ## Cursed items
 Cursed items have a chance of being dropped from killing monsters only in the dungeon and items in this category typically have some 
