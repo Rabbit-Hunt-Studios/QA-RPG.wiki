@@ -18,7 +18,7 @@
     * Shop : Players can buy items and question templates from here.
     * Summon : Players can use their question templates to summon a custom question that other player can found.
     * Profile : Players can look into their created question, inventory and the player can upgrade to increase their power.
-    * How to play : Player can look into the tutorial (This page).
+    * How to play : Player can look into the tutorial.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378f45b3c3768009eab676d/download/Hubhub.png)
 
