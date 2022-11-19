@@ -11,14 +11,6 @@
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/63787669d91315004a9b2122/download/home.png)
 
-
-### Login page
-* Player can choose to login with their account or with login with google and discord.
-
-
-![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/637877a636c301046d19cd37/download/Login.png)
-
-
 ### Main page
 * Player can choose variety type of options.
     * Dungeon : Enter the dungeon to answer the question.
