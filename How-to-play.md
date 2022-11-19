@@ -65,10 +65,6 @@
 * A player can buy items and question templates.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378adc588a5a300a57d5ff2/download/shop.png)
-* Tips : A player can hold their cursor to the item to see its description.
-
-![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378aee62e0a4d020611af1d/download/tips.png)
-
 
 ----
 
@@ -99,3 +95,8 @@
 * You can awaken with a chance to increase the max level of the upgrade.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378ade368c66d02936aaa4a/download/upgrade.png)
+
+### Gameplay Tips
+* Tips : A player can hold their cursor to the item to see its description.
+
+![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378aee62e0a4d020611af1d/download/tips.png)
