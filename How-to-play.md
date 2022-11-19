@@ -22,6 +22,7 @@
 
 ### Select item page
 * After player pressed dungeon button player will select their items before enter their dungeon. The default is 3 items per round.
+    * Optinal : Player can enter dungeon without choosing an item.
     * Tips! : You can upgrade the max dungeon inventory by awaken in the upgrade page.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/63787cd88c7fc10227a2ae95/download/select.png)
