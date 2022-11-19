@@ -14,8 +14,8 @@
 * Player can choose variety type of options.
     * Dungeon : Enter the dungeon to answer the question.
     * Shop : Player can buy items and question templates from here.
-    * summon : Player can use their question templates to summon a custom question that other player can found.
-    * profile : Player can look into their created question, inventory and the player can upgrade to increase their power.
+    * Summon : Player can use their question templates to summon a custom question that other player can found.
+    * Profile : Player can look into their created question, inventory and the player can upgrade to increase their power.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/63787900a8ab0e0126bbd75c/download/Main.png)
 
