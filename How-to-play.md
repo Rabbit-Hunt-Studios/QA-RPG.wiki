@@ -11,7 +11,7 @@
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/63787669d91315004a9b2122/download/home.png)
 
-### Main page
+### Hub page
 * Player can choose variety type of options.
     * Dungeon : Enter the dungeon to answer the question.
     * Shop : Player can buy items and question templates from here.
