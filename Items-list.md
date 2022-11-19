@@ -22,20 +22,20 @@ Store items have minor benefits and can be bought with coins in the store on the
 * Sturdy, reliable, now that's a shield. Blocks 37.5 percent of damage taken.
 
 ### Coin bag - 75 coins
-* Hand crafted leather bag that holds more than you think. Coin gain is multiplied by 1.8.
+* Hand crafted leather bag that holds more than you think. Coin gain is multiplied by 2.1.
 
 ## Cursed items
 Cursed items have a chance of being dropped from killing monsters only in the dungeon and items in this category typically have some 
 added benefits along with penalties.
 
 ### Greedy bag
-* A mysterious devilish aura surrounds it. Multiplies coin gain by 3 times, but also multiplies damage taken by 2.5 times.
+* A mysterious devilish aura surrounds it. Multiplies coin gain by 3.25 times, but also multiplies damage taken by 2.5 times.
 
 ### Blood Pact
 * Your blood is valuable to demons as coins are to you. Lose 15 percent of max health instantly, but multiplies coin gain by 2.25 times.
 
 ### Poisonous Cloud
-* Don't know who thought using poison was a good idea. Lose 10 percent of max health instantly, but adds 30 percent escape chance.
+* Don't know who thought using poison was a good idea. Lose 10 percent of max health instantly, but adds 40 percent escape chance.
 
 ### Adrenaline Shot
 * Blood rushes through your body, empowering you for a short period. Heals 12 percent of max health, but coin gains becomes zero.
@@ -69,7 +69,7 @@ Chest exclusives, similarly to Cursed items, have a chance of being dropped from
 * This drink is said to be procured from the Fountain of Youth. Heal 30 percent of max health instantly and blocks 30 percent of incoming damage.
 
 ### Book of Alchemy
-* Every imaginable forbidden magic is contained in this very book. Coin gain is multiplied by 2.5.
+* Every imaginable forbidden magic is contained in this very book. Coin gain is multiplied by 4.
 
 ### Glove of Midas
 * A glove enchanted with replication magic. Ensures that 2 items of the same kind drop from monster.
