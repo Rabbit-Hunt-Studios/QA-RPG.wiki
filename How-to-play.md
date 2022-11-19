@@ -26,3 +26,11 @@
     * Tips! : You can upgrade the max dungeon inventory by awaken in the upgrade page.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/63787cd88c7fc10227a2ae95/download/select.png)
+
+
+### Dungeon page
+* A player has 2 options to choose
+    * Walk : A player walk-in through the dungeon and face a random event.
+    * Exit : A player exit from the dungeon but randomly face a monster before exit or not.
+
+![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378a4413449c905dc4675be/download/dungeon.png) 
