@@ -43,3 +43,12 @@
     * Optional : If you think the question is bad or this question is underrated you can choose to report or commend by ticking on the top-right.
  
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378a9b8dab5b1062bc69955/download/battle.png)
+
+### Summon page
+* Before summoning a monster, you have to choose the question templates that you want to summon.
+
+![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378abe06f8fb9054949f603/download/choose_sm.png)
+
+* After that you have to type 4 choices and choose the correct choice before summoning a monster.
+
+![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378ac8e2daf9805253ed08a/download/summon.png)
