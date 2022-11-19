@@ -18,8 +18,9 @@
     * Shop : Players can buy items and question templates from here.
     * Summon : Players can use their question templates to summon a custom question that other player can found.
     * Profile : Players can look into their created question, inventory and the player can upgrade to increase their power.
+    * How to play : Player can look into the tutorial (This page).
 
-![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/63787900a8ab0e0126bbd75c/download/Main.png)
+
 
 ----
 
@@ -51,20 +52,30 @@
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378a9b8dab5b1062bc69955/download/battle.png)
 
 ----
+
 ### Shop page
 * A player can buy items and question templates.
     * Warning! : You can buy only 1 items or question template at a time.
-    * Tips : A player can hold their cursor to the item to see its description.
-![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378adc588a5a300a57d5ff2/download/shop.png)
 
+![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378adc588a5a300a57d5ff2/download/shop.png)
+* Tips : A player can hold their cursor to the item to see its description.
+
+![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378aee62e0a4d020611af1d/download/tips.png)
 
 
 ----
+
 ### Summon page
 * Before summoning a monster, you have to choose the question templates that you want to summon.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378abe06f8fb9054949f603/download/choose_sm.png)
 
-* After that you have to type 4 choices and choose the correct choice before summoning a monster.
+* After that you have to enter 4 choices and choose the correct choice before summoning a monster.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378ac8e2daf9805253ed08a/download/summon.png)
+
+----
+
+### Profile page
+* 
+![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378adc7b1bb94061546e6cb/download/profile.png)
