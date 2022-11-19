@@ -39,7 +39,7 @@
 * When player face a monster, it's mean that player is in the battle in the dungeon.
 * Player have to answer a question by choosing a correct choice and click fight to fight a monster.
     * Tips : you can run away from monster but it's not guarantee that you can escape a battle.
-    * Tips#2 : You can use an item by select an item from the battle but you can use 1 item per time.
+    * Tips#2 : You can use an item by select an item from your dungeon inventory but you can use 1 item per battle.
     * Optional : If you think the question is bad or this question is underrated you can choose to report or commend by ticking on the top-right.
  
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378a9b8dab5b1062bc69955/download/battle.png)
