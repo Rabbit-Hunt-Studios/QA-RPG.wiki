@@ -34,7 +34,7 @@
 ----
 
 ### Dungeon page
-* A player has 2 options to choose
+* A player has 3 options to choose
     * Walk : A player walk-in through the dungeon and face a random event.
     * Exit : A player exit from the dungeon but randomly face a monster before exit or not.
     * Report previous question : If a player want to report previous question. Player can press this button.
@@ -83,5 +83,18 @@
 ----
 
 ### Profile page
-* 
+* A player can look into their created question and claim bounty from it. Also a player can look into their inventory.
+* Player can press upgrade button to enter the upgrade page for increasing their power.
+
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378adc7b1bb94061546e6cb/download/profile.png)
+
+----
+
+### Upgrade page
+* A player can choose to upgrade different abilities.
+    * Max HP : Increase your max health
+    * Max coins gain per monster : Increase the max money gained from your created question.
+    * Rate coins gained per monster : Increase the rate money gained from your created question.
+* You can awaken with a chance to increase the max level of the upgrade.
+
+![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378ade368c66d02936aaa4a/download/upgrade.png)
