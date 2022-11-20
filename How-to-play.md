@@ -56,8 +56,9 @@
     * Tips#2 : You can use an item by select an item from your dungeon inventory but you can use 1 item per battle.
     * Optional : If you think the question is bad or this question is underrated you can choose to report or commend by ticking on the top-right corner  
       before you fight a monster or run away.
+* A question has different difficult which its mean that the harder of the question is, the rate of coin that earned from defeated monster is also increase but nether that the damage when you answer it wrong is also increase.
     
-![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378a9b8dab5b1062bc69955/download/battle.png)
+![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/637a147bfc722501bfcd0e48/download/Battle2.png)
 
 ----
 
