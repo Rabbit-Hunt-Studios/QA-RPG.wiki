@@ -12,7 +12,7 @@
 
 ----
 
-### Hub page
+### Hub
 * Player can choose variety type of options.
     * Dungeon : Enter the dungeon to answer the question.
     * Shop : Players can buy items and question templates from here.
@@ -24,7 +24,7 @@
 
 ----
 
-### Select item page
+### Select items
 * After player pressed dungeon button player will select their items before enter their dungeon. The default is 3 items per round.
     * Optinal : Players can enter dungeon without choosing an item.
     * Tips! : You can upgrade the max dungeon inventory by awaken in the upgrade page.
@@ -33,7 +33,7 @@
 
 ----
 
-### Dungeon page
+### Dungeon
 * A player has 3 options to choose
     * Walk : A player walk-in through the dungeon and face a random event.
     * Exit : A player exit from the dungeon but randomly face a monster before exit or not.
@@ -49,7 +49,7 @@
 
 ----
 
-### Battle page
+### Battle
 * When player face a monster, it's mean that player is in the battle in the dungeon.
 * Player have to answer a question by choosing a correct choice and click fight to fight a monster.
     * Tips : you can run away from monster but it's not guarantee that you can escape a battle.
@@ -61,14 +61,14 @@
 
 ----
 
-### Shop page
+### Shop
 * A player can buy items and question templates.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378adc588a5a300a57d5ff2/download/shop.png)
 
 ----
 
-### Summon page
+### Summon
 * Before summoning a monster, you have to choose the question templates that you want to summon.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378abe06f8fb9054949f603/download/choose_sm.png)
@@ -79,7 +79,7 @@
 
 ----
 
-### Profile page
+### Profile
 * A player can look into their created question and claim bounty from it. Also a player can look into their inventory.
 * Player can press upgrade button to enter the upgrade page for increasing their power.
 
@@ -87,7 +87,7 @@
 
 ----
 
-### Upgrade page
+### Upgrade
 * A player can choose to upgrade different abilities.
     * Max HP : Increase your max health
     * Max coins gain per monster : Increase the max money gained from your created question.
