@@ -16,7 +16,7 @@
 * Player can choose variety type of options.
     * Dungeon : Enter the dungeon to answer the question.
     * Shop : Players can buy items and question templates from here.
-    * Summon : Players can use their question templates to summon a custom question that other player can found.
+    * Summon : Players can use their question templates to summon a monster as a custom question that other player can found.
     * Profile : Players can look into their created question, inventory and the player can upgrade to increase their power.
     * How to play : Player can look into the tutorial.
 
