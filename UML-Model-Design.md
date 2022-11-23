@@ -1,1 +1,1 @@
-![UML](https://trello.com/1/cards/6343ab7e7ce49e00fb658ea8/attachments/63491a812b1ff601d5ebc126/previews/63491a822b1ff601d5ebc132/download/QA-RPG-UML.png)
+![UML](https://trello.com/1/cards/6343ab7e7ce49e00fb658ea8/attachments/637d96e19879e300b4517ea5/download/Qa_rpg.drawio.png)
