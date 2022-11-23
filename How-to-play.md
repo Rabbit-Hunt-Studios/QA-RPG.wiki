@@ -38,12 +38,12 @@
     * Walk : A player walk-in through the dungeon and face a random event.
     * Exit : A player exit from the dungeon but randomly face a monster before exit or not.
     * Report previous question : If a player want to report previous question. Player can press this button.
-    * Warning ! : If you died in a dungeon, all of your coins and items gained from the dungeon are lost.
+    * Warning ! : If you died in the dungeon, all of your coins and items gained from the dungeon are lost.
 * There is a different type of text color depend on the action
     * Red : Losing health points.
     * Green : Healing from items or blocking damage.
-    * Yellow : Earn a coin and found treasure.
-    * Blue : Earn an item.
+    * Yellow : Earn a coin or found a treasure.
+    * Blue : Earn an random item.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378f460b02190063043797a/download/Dungeon3.png)
 
@@ -52,8 +52,6 @@
 ### Battle
 * When player face a monster, it's mean that player is in the battle in the dungeon.
 * Player have to answer a question by choosing a correct choice and click fight to fight a monster.
-    * Tips : you can run away from monster but it's not guarantee that you can escape a battle.
-    * Tips#2 : You can use an item by select an item from your dungeon inventory but you can use 1 item per battle.
     * Optional : If you think the question is bad or this question is underrated you can choose to report or commend by ticking on the top-right corner  
       before you fight a monster or run away.
 * A question has different difficult which its mean that the harder of the question is, the rate of coin that earned from defeated monster is also increase but nether that the damage when you answer it wrong is also increase.
@@ -101,3 +99,5 @@
 * Tips : A player can hold their cursor to the item to see its description.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378aee62e0a4d020611af1d/download/tips.png)
+* Tips #2 : When you are in the battle, you can run away from monster but it's not guarantee that you can escape a battle.
+* Tips #3 : You can use an item by select an item from your dungeon inventory to help out between the battle but you can use 1 item per battle.
