@@ -104,9 +104,9 @@ In this page, the player can see their stats(maximum health, awaken level, coins
 
 ### Upgrade
 On this page, players can choose to upgrade one specific stat of theirs.
-    * Max HP : Increase your max health
-    * Max coins gain per monster : Increase the maximum money gained from your created question.
-    * Rate coins gained per monster : Increase the rate money gained from your created question.
+   * Max HP : Increase your max health
+   * Max coins gain per monster : Increase the maximum money gained from your created question.
+   * Rate coins gained per monster : Increase the rate money gained from your created question.
 
 Awakening is not guaranteed, as there is chance that it could fail. However, if it succeeds, it will:
    * Increase amount of times you can upgrade your stats.
