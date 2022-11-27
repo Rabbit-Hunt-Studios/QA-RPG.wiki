@@ -2,66 +2,73 @@
 
 * This is the tutorial that show how to play QA-RPG text-based game.
 
-
-### Home page
-* When user open website the home page will pop up
-* User can choose to login if they already has an account or sign up if they don't have an account. 
-
-
-![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/63787669d91315004a9b2122/download/home.png)
-
 ----
 
 ### Hub
-* Player can choose variety type of options.
-    * Dungeon : Enter the dungeon to answer the question.
-    * Shop : Players can buy items and question templates from here.
-    * Summon : Players can use their question templates to summon a monster as a custom question that other player can found.
-    * Profile : Players can look into their created question, inventory and the player can upgrade to increase their power.
-    * How to play : Player can look into the tutorial.
+As you can see, there are 5 options for the player to choose.
+1. Dungeon : This button sends you to the item selection page where you can select items to go into the dungeons.
+2. Shop : This will take you to the shops where you can buy [items](https://github.com/QA-RPG/QA-RPG/wiki/Items-list#store-items) and templates.
+3. Summon : You will be taken to a template selection page where you can select a template to create a new question.
+4. Profile : This will take you to your profile.
+5. How to play : This will take you back to this page.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378f45b3c3768009eab676d/download/Hubhub.png)
 
 ----
 
 ### Select items
-* After player pressed dungeon button player will select their items before enter their dungeon. The default is 3 items per round.
-    * Optinal : Players can enter dungeon without choosing an item.
-    * Tips! : You can upgrade the max dungeon inventory by awaken in the upgrade page.
+On this page, players can select items to take into the dungeons though this is not required, players can choose to save the items for later. At the start of the game, you only have 3 slots to take items so choose wisely. 
+- To take an item into the dungeon:
+   1. click on item that you want on the left side.
+   2. enter the amount that you want, the default set is 1.
+   3. press select to transfer it into the dungeon inventory.
+   4. when you are done, press the 'Dungeon' button to start the game.
+
+*** This also works the other way around. You can transfer items in your dungeon inventory back to your normal inventory.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/63787cd88c7fc10227a2ae95/download/select.png)
 
 ----
 
 ### Dungeon
-* A player has 3 options to choose
-    * Walk : A player walk-in through the dungeon and face a random event.
-    * Exit : A player exit from the dungeon but randomly face a monster before exit or not.
-    * Report previous question : If a player want to report previous question. Player can press this button.
-    * Warning ! : If you died in the dungeon, all of your coins and items gained from the dungeon are lost.
-* There is a different type of text color depend on the action
-    * Red : Losing health points.
-    * Green : Healing from items or blocking damage.
-    * Yellow : Earn a coin or found a treasure.
-    * Blue : Earn an random item.
+In the dungeon, the player has 3 options to choose:
+   1. Walk : After pressing this button, player can encounter 1 of these 3 events: nothing, a monster(question), or treasure.
+   2. Exit : Player will either exit the dungeon immediately or encounter a monster(question) first.
+   3. Report previous question : Reports the previous question that you saw. Also carries over from the last dungeon.
+* The giant square on the left is the log which is a text that informs the player what is happening. Different color text indicates different events.
+   * Red : Player loses health points.
+   * Green : Player heals health points or gets damaged blocked from items.
+   * Yellow : Player earns coins or finds a treasure chest.
+   * Blue : Player gets an item from a monster or a treasure chest.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378f460b02190063043797a/download/Dungeon3.png)
 
 ----
 
 ### Battle
-* When player face a monster, it's mean that player is in the battle in the dungeon.
-* Player have to answer a question by choosing a correct choice and click fight to fight a monster.
-    * Optional : If you think the question is bad or this question is underrated you can choose to report or commend by ticking on the top-right corner  
-      before you fight a monster or run away.
-* A question has different difficult which its mean that the harder of the question is, the rate of coin that earned from defeated monster is also increase but nether that the damage when you answer it wrong is also increase.
+On this page, players can choose to answer the question or run away from it.
+
+- In front of each question, there is an indicator (easy, medium, and hard) telling the player approximately how much damage the question will do to the player.
+- To answer a question:
+  1. Choose the choice you think is correct.
+  2. Then press fight and see on the next page if you answered it correctly or not.
+- Additionally, in battle, you can use items. Each item has its own effect which you can see when you hover over it or visit this [page](https://github.com/QA-RPG/QA-RPG/wiki/Items-list#overview).
+  1. Click on the drop-down list to select an item.
+  2. Press use item to use it and activate its effects.
+
+*** You can also choose to report the question if the question is incorrect or you think its inappropriate. <br>
+*** On the other hand, you can also commend the question if you think its good.
     
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/637a147bfc722501bfcd0e48/download/Battle2.png)
 
 ----
 
 ### Shop
-* A player can buy items and question templates.
+This is the place where player can buy items and question templates.
+- To buy something:
+  1. Select the item or template that you want.
+  2. Enter amount that you want.
+  3. Lastly, press buy and if you have enough money, the thing you bought will go into your inventory automatically.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378adc588a5a300a57d5ff2/download/shop.png)
 
