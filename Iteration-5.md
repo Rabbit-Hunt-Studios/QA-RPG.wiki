@@ -20,15 +20,15 @@
 ## Tasks
 
 - Find a Server host that is suitable for the project.
-- Upload the project into the cloud server
-- Open the beta test for the tester to test and feedback.
-- Fix the bug about the feedback that testers have feedback about it.
+- Upload the project into the cloud server.
+- Open the beta test for the tester to test and get their feedback.
+- Fix the bugs reported by the testers.
 
 ----
 
 ## Acceptance Criteria
 
-- Everything is completely working and the project is uploaded to the cloud server
+- Everything is working and the project is uploaded to the cloud server.
 
 
 
