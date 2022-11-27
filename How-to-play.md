@@ -1,8 +1,11 @@
-## Tutorial
+# Tutorial
 
-* This is the tutorial that show how to play QA-RPG text-based game.
+This tutorial is broken down into 2 parts. The first part is explains the basics of the game and the second part explains the navigation of pages and how each page is used.
 
-----
+## Game basics
+To put it simply, this game is a question answering game. However, in order to make the game more interesting, we added an RPG element to it. That means the monsters are represented by monsters and by answering the question you are fighting the monster. When you defeat a monster or answer a question correctly, you earn coins or items which then can be used to upgrade your stats or create a question of your own.
+
+## Game Pages
 
 ### Hub
 As you can see, there are 5 options for the player to choose.
