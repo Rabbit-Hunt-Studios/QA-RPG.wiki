@@ -101,3 +101,4 @@
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378aee62e0a4d020611af1d/download/tips.png)
 * Tips #2 : When you are in the battle, you can run away from monster but it's not guarantee that you can escape a battle.
 * Tips #3 : You can use an item by select an item from your dungeon inventory to help out between the battle but you can use 1 item per battle.
+* Tips #4 : You can click Every Tips box
