@@ -75,30 +75,42 @@ This is the place where player can buy items and question templates.
 ----
 
 ### Summon
-* Before summoning a monster, you have to choose the question templates that you want to summon.
+Before summoning a monster, you have to choose a template. Each template is different and the '___' or blanks is where you will enter your own words. <br>
+
+*** If you don't have any templates, you can use the tips button to go to the shop page.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378abe06f8fb9054949f603/download/choose_sm.png)
 
-* After that you have to enter 4 choices and choose the correct choice before summoning a monster.
+After that you have to enter every field which includes:
+- the blanks in the question 
+- all 4 choices 
+- choosing the correct choice
+
+Once you have done this then you may summon a monster. Summoning a monster also costs 50 coins so make sure you have some coins leftover.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378ac8e2daf9805253ed08a/download/summon.png)
 
 ----
 
 ### Profile
-* A player can look into their created question and claim bounty from it. Also a player can look into their inventory.
-* Player can press upgrade button to enter the upgrade page for increasing their power.
+In this page, the player can see their stats(maximum health, awaken level, coins, and amount of questions the player has summoned), questions, and their items and templates owned.
+
+* Player can claim bounty from a question by scrolling to it and clicking claim.
+* Player can also press upgrade button to enter the upgrade page for increasing their stats.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378adc7b1bb94061546e6cb/download/profile.png)
 
 ----
 
 ### Upgrade
-* A player can choose to upgrade different abilities.
+On this page, players can choose to upgrade one specific stat of theirs.
     * Max HP : Increase your max health
-    * Max coins gain per monster : Increase the max money gained from your created question.
+    * Max coins gain per monster : Increase the maximum money gained from your created question.
     * Rate coins gained per monster : Increase the rate money gained from your created question.
-* You can awaken with a chance to increase the max level of the upgrade.
+
+Awakening is not guaranteed, as there is chance that it could fail. However, if it succeeds, it will:
+   * Increase amount of times you can upgrade your stats.
+   * Increase amount of dungeon inventory slots.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378ade368c66d02936aaa4a/download/upgrade.png)
 
@@ -106,6 +118,3 @@ This is the place where player can buy items and question templates.
 * Tips : A player can hold their cursor to the item to see its description.
 
 ![](https://trello.com/1/cards/63787470061ddf00e66fc2b7/attachments/6378aee62e0a4d020611af1d/download/tips.png)
-* Tips #2 : When you are in the battle, you can run away from monster but it's not guarantee that you can escape a battle.
-* Tips #3 : You can use an item by select an item from your dungeon inventory to help out between the battle but you can use 1 item per battle.
-* Tips #4 : You can click Every Tips box
