@@ -40,7 +40,7 @@
 We uploaded our application to cloud on time.
 
 ### What went wrong?
-NA
+- N/A
 
 ### What did we learn?
 We learned how to use pythonanywhere service.
