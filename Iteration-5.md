@@ -37,10 +37,10 @@
 ## Retrospective
 
 ### What went right?
-We uploaded our application to cloud on time.
+- We uploaded our application to cloud on time.
 
 ### What went wrong?
 - N/A
 
 ### What did we learn?
-We learned how to use pythonanywhere service.
+- We learned how to use pythonanywhere service.
